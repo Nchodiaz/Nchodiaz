@@ -1,10 +1,10 @@
 # Ignacio Díaz Guidet
 
-**Junior Data Analyst | SQL · Power BI · Python · Excel**
+**Data Analyst | SQL · Power BI · Python · Excel**
 
 I build reproducible analyses that turn raw data into business insights, clear dashboards and practical recommendations. My background in operations, sales and hospitality across Spain and Switzerland gives me a strong understanding of the people and processes behind the numbers.
 
-**Based in Spain · Open to fully remote Junior Data Analyst, BI and Reporting roles.**
+**Based in Spain · Open to fully remote Data Analyst, BI and Reporting roles.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nachodiazg/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Selected%20projects-181717?logo=github&logoColor=white)](#selected-portfolio)
@@ -34,7 +34,7 @@ The projects above are my portfolio work. My other public repositories include f
 
 ## Sobre mí
 
-Me estoy especializando en análisis de datos y Business Intelligence. Me interesa entender el problema de negocio, comprobar la calidad del dato y entregar resultados reproducibles y útiles para la toma de decisiones. Busco una oportunidad junior 100 % remota desde España.
+Desarrollo proyectos de análisis de datos y Business Intelligence. Me interesa entender el problema de negocio, comprobar la calidad del dato y entregar resultados reproducibles y útiles para la toma de decisiones. Busco oportunidades de análisis de datos y BI 100 % remotas desde España.
 
 **Languages / Idiomas:** Spanish (native) · English (B2) · Portuguese (B1) · German (A1) · French (A1)
 
