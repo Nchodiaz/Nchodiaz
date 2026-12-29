@@ -1,64 +1,41 @@
-<div align="center">
+# Ignacio Díaz Guidet
 
-<!-- GitHub profile README -->
+**Junior Data Analyst | SQL · Power BI · Python · Excel**
 
-# Ignacio Díaz
+I build reproducible analyses that turn raw data into business insights, clear dashboards and practical recommendations. My background in operations, sales and hospitality across Spain and Switzerland gives me a strong understanding of the people and processes behind the numbers.
 
-### Data Analyst | Python · SQL · Excel · Data Visualization
+**Based in Spain · Open to fully remote Junior Data Analyst, BI and Reporting roles.**
 
-I turn messy data and open-ended business questions into clear, reproducible decisions.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nachodiazg/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Selected%20projects-181717?logo=github&logoColor=white)](#selected-portfolio)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nachodiazgcom/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Featured%20projects-181717?logo=github)](#featured-work)
+## Selected portfolio
 
-</div>
+| Project | Business question and deliverable | Tools |
+| --- | --- | --- |
+| [E-commerce Business Analytics](https://github.com/Nchodiaz/ecommerce-business-analytics) | How can a retailer improve retention and commercial performance? 541,909 source transaction lines reconciled, customer cohorts, RFM, an executive Excel report and a [dashboard preview](https://github.com/Nchodiaz/ecommerce-business-analytics/blob/main/assets/dashboard.png). | SQL, DuckDB, Python, Excel, Streamlit |
+| [SaaS Revenue Operations](https://github.com/Nchodiaz/saas-revenue-operations-powerbi) | Why is recurring revenue growth slowing? A source-controlled Power BI model case study with 30+ DAX measures, MRR bridge, retention and acquisition KPIs. [Executive preview](https://github.com/Nchodiaz/saas-revenue-operations-powerbi/blob/main/assets/dashboard-preview.png); synthetic data; native report build instructions included. | Power BI, DAX, Power Query, Python |
+| [Retail Demand Forecasting](https://github.com/Nchodiaz/retail-demand-forecasting) | Can sales history support inventory decisions? A historical temporal-holdout comparison of linear regression and random forest, with feature-importance and [prediction diagnostics](https://github.com/Nchodiaz/retail-demand-forecasting/blob/main/assets/predictions-vs-actual.png). Exploratory case study, not a production forecast. | Python, pandas, scikit-learn |
 
-## About me
+### Additional technical work
 
-I am building my career in data analytics with a background in operations, sales, hospitality and customer-facing work across Spain and Switzerland. That mix helps me connect the numbers to the people, processes and decisions behind them.
+- [Jev Quant Lab](https://github.com/Nchodiaz/jev-quant-lab) — point-in-time data pipelines, quality checks, analytical experiments and temporal validation; synthetic demo and 78 passing automated tests in the December 2026 audit.
+- [Small-Cap Gap Statistics](https://github.com/Nchodiaz/SmallCap_GAP_Stats) — React/TypeScript visual analytics prototype. It is not a validated market-research dataset.
 
-My current work focuses on:
+The projects above are my portfolio work. My other public repositories include forks of open-source projects for learning and experimentation; those are not presented as original work.
 
-- data cleaning, exploratory analysis and clear visual communication;
-- reproducible Python and SQL workflows;
-- time-aware validation for forecasting and market data;
-- dashboards that make complex results useful to non-technical users;
-- honest documentation of assumptions, limitations and data quality.
+## Technical skills
 
-I am open to **Data Analyst, Business Analyst and Junior Analytics** opportunities in Europe or remote.
+- **Data analysis:** SQL, Python (pandas, NumPy, Polars), Excel, DuckDB
+- **Business intelligence:** Power BI, DAX, Power Query, dashboards, KPI design, reporting
+- **Data quality and modeling:** dimensional modeling, validation, reconciliation, temporal evaluation, baseline comparison
+- **Visualization:** Streamlit, Plotly, Matplotlib, Seaborn
+- **Reproducibility:** Git, pytest, documented sources, assumptions and limitations
 
-## Featured work
+## Sobre mí
 
-| Project | What it demonstrates | Evidence |
-|---|---|---|
-| [SaaS Revenue Operations — Power BI](https://github.com/Nchodiaz/saas-revenue-operations-powerbi) | Star schema, Power Query, DAX, MRR bridge, retention, profitability and acquisition efficiency | **30+ DAX measures** with fully reconciled recurring-revenue movements |
-| [E-commerce Business Analytics](https://github.com/Nchodiaz/ecommerce-business-analytics) | DuckDB star schema, SQL marts, RFM segmentation, cohort retention, Streamlit and an executive Excel report | **541,909** source rows reconciled with zero orphan keys |
-| [Jev Quant Lab](https://github.com/Nchodiaz/jev-quant-lab) | Point-in-time data modeling, Bronze/Silver/Gold layers, DuckDB/Polars pipelines, temporal validation and experiment auditing | **74 automated tests passing** |
-| [Retail Demand Forecasting](https://github.com/Nchodiaz/retail-demand-forecasting) | Data cleaning, lag features, temporal holdout, baseline comparison and model interpretation | Random Forest improved RMSE by **14.6%** vs. linear regression |
-| [Small-Cap Gap Statistics](https://github.com/Nchodiaz/SmallCap_GAP_Stats) | Interactive analytical dashboard, gap filtering, descriptive statistics and transparent demo-data behavior | TypeScript production build verified |
+Me estoy especializando en análisis de datos y Business Intelligence. Me interesa entender el problema de negocio, comprobar la calidad del dato y entregar resultados reproducibles y útiles para la toma de decisiones. Busco una oportunidad junior 100 % remota desde España.
 
-## Toolkit
+**Languages / Idiomas:** Spanish (native) · English (B2) · Portuguese (B1) · German (A1) · French (A1)
 
-```text
-Analysis        Python · pandas · Polars · NumPy · SQL · DuckDB
-Modeling        scikit-learn · temporal validation · baseline comparison
-Visualization   Plotly · Matplotlib · Seaborn · Recharts · Streamlit
-Business        Excel · pivot tables · dashboards · process improvement
-Engineering     Git · pytest · Pydantic · PyArrow · data-quality checks
-```
-
-## How I approach analysis
-
-1. Start with the decision, not the chart.
-2. Check provenance, missingness and leakage before modeling.
-3. Build a simple baseline before adding complexity.
-4. Make the workflow reproducible and the limitations visible.
-5. Communicate the result in language the stakeholder can act on.
-
-## Languages
-
-Spanish (native) · English (B2) · Portuguese (B1) · German (A1) · French (A1)
-
----
-
-If you are hiring for an analytics role and value curiosity, ownership and transparent work, [let's connect on LinkedIn](https://www.linkedin.com/in/nachodiazgcom/).
+[Connect on LinkedIn](https://www.linkedin.com/in/nachodiazg/)
