@@ -11,18 +11,15 @@ I build reproducible analyses that turn raw data into business insights, clear d
 
 ## Selected portfolio
 
-| Project | Business question and deliverable | Tools |
+| Project | Finding and decision | Tools |
 | --- | --- | --- |
-| [E-commerce Business Analytics](https://github.com/Nchodiaz/ecommerce-business-analytics) | How can a retailer improve retention and commercial performance? 541,909 source transaction lines reconciled, customer cohorts, RFM, an executive Excel report and a [dashboard preview](https://github.com/Nchodiaz/ecommerce-business-analytics/blob/main/assets/dashboard.png). | SQL, DuckDB, Python, Excel, Streamlit |
-| [SaaS Revenue Operations](https://github.com/Nchodiaz/saas-revenue-operations-powerbi) | Why is recurring revenue growth slowing? A source-controlled Power BI model case study with 30+ DAX measures, MRR bridge, retention and acquisition KPIs. [Executive preview](https://github.com/Nchodiaz/saas-revenue-operations-powerbi/blob/main/assets/dashboard-preview.png); synthetic data; native report build instructions included. | Power BI, DAX, Power Query, Python |
-| [Retail Demand Forecasting](https://github.com/Nchodiaz/retail-demand-forecasting) | Can sales history support inventory decisions? A historical temporal-holdout comparison of linear regression and random forest, with feature-importance and [prediction diagnostics](https://github.com/Nchodiaz/retail-demand-forecasting/blob/main/assets/predictions-vs-actual.png). Exploratory case study, not a production forecast. | Python, pandas, scikit-learn |
+| [E-commerce Business Analytics](https://github.com/Nchodiaz/ecommerce-business-analytics) | November sales grew 30.7% month over month as orders rose 35.7% and average order value fell 3.7%. Plan capacity around order volume. [Excel report](https://github.com/Nchodiaz/ecommerce-business-analytics/blob/main/reports/ecommerce-business-analytics.xlsx) | DuckDB SQL, Python, Excel, Streamlit |
+| [SaaS Revenue Operations](https://github.com/Nchodiaz/saas-revenue-operations-powerbi) | In a synthetic SaaS case, 7 cancellations on the Scale plan accounted for 75.3% of December's lost recurring revenue from churn. Investigate this segment first. [Design preview](https://github.com/Nchodiaz/saas-revenue-operations-powerbi/blob/main/assets/dashboard-preview.png) | Power BI, DAX, Power Query |
+| [Retail Demand Forecasting](https://github.com/Nchodiaz/retail-demand-forecasting) | A six-month activity window reduced RMSE by 22.8% versus the prior-month baseline across known shop–item pairs in six rolling validation months. [Monthly results and limitations](https://github.com/Nchodiaz/retail-demand-forecasting/tree/main/benchmarks) | Python, pandas, scikit-learn |
 
 ### Additional technical work
 
-- [Jev Quant Lab](https://github.com/Nchodiaz/jev-quant-lab) — point-in-time data pipelines, quality checks, analytical experiments and temporal validation; synthetic demo and 78 passing automated tests in the December 2026 audit.
-- [Small-Cap Gap Statistics](https://github.com/Nchodiaz/SmallCap_GAP_Stats) — React/TypeScript visual analytics prototype. It is not a validated market-research dataset.
-
-The projects above are my portfolio work. My other public repositories include forks of open-source projects for learning and experimentation; those are not presented as original work.
+[Jev Quant Lab](https://github.com/Nchodiaz/jev-quant-lab) explores how to keep future information out of historical analyses. The demo uses synthetic data and includes checks for data availability and timing.
 
 ## Technical skills
 
